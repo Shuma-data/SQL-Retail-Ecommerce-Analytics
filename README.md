@@ -1,12 +1,12 @@
 # Retail E-Commerce SQL Analytics
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes a retail e-commerce dataset using MySQL to understand revenue performance, product performance, customer behavior, payment patterns, geographic performance, delivery operations, and customer demographics.
 
 The analysis was designed as a business-focused SQL portfolio project, moving from basic aggregations into CTEs, window functions, ranking, segmentation, and cross-dimensional analysis.
 
-## 🎯 Business Objective
+##  Business Objective
 
 The project aims to answer questions such as:
 
@@ -18,7 +18,7 @@ The project aims to answer questions such as:
 - Which customer age groups are most valuable?
 - How do customer demographics relate to category purchasing?
 
-## 🛠️ Tools & SQL Techniques
+##  Tools & SQL Techniques
 
 **Tools:** MySQL / MySQL Workbench
 
@@ -48,7 +48,7 @@ The database contains four main tables:
 
 The `sales` table contains transaction-level information including customer, product, order date/time, quantity, pricing, discounts, total amount, payment mode, order status, rating, location, and customer age information.
 
-## 🔍 Analysis Areas
+## Analysis Areas
 
 ### 1. Business & Revenue Analysis
 - Overall business KPIs
@@ -82,7 +82,7 @@ The `sales` table contains transaction-level information including customer, pro
 - Age-group performance
 - Age group × category analysis
 
-## 💡 Key Findings
+##  Key Findings
 
 ### 1. Electronics is the dominant revenue category
 
@@ -164,10 +164,19 @@ Customer rankings can be used to identify valuable customers for loyalty program
 ### 6. Maintain delivery consistency
 The analysis does not indicate a major delivery-time concentration or strong state-level delivery imbalance. Maintaining this consistency should remain an operational priority.
 
-## 🧠 Portfolio Takeaway
+##  Portfolio Takeaway
 
 This project demonstrates how SQL can move beyond simple querying into business analysis by combining:
 
 **aggregation → joins → CTEs → window functions → segmentation → business interpretation**
 
 The goal is not only to calculate metrics, but to translate those metrics into actionable business insights.
+
+##  Author
+
+Shuma Laka
+
+Data Analytics | SQL | Python | Power BI
+
+🔗 [LinkedIn](https://www.linkedin.com/in/shuma-data)  
+💻 [GitHub](https://github.com/Shuma-data)
