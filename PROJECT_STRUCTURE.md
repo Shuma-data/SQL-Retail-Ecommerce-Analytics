@@ -14,9 +14,17 @@ SQL-Retail-Ecommerce-Analytics/
 ├── results/
 │   └── README.md
 ├── screenshots/
-│   └── README.md
+│   ├── README.md
+│   ├── 01_category_revenue.png
+│   ├── 02_top_10_products.png
+│   ├── 03_top_customers.png
+│   ├── 04_payment_method_performance.png
+│   ├── 05_state_performance.png
+│   ├── 06_delivery_time_distribution.png
+│   ├── 07_age_group_performance.png
+│   └── age_group_analysis_query_attempt_cropped.png
 └── data/
     └── README.md
 ```
 
-The repository separates executable SQL from presentation assets and documentation.
+The repository separates executable SQL from documentation and presentation evidence.
